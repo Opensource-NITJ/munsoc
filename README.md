@@ -2,6 +2,20 @@
 
 <div align="center">
 
+<a href="https://blazingfast.io/" target="_blank" rel="noopener noreferrer">
+  <img src="https://blazingfast.io/favicon.ico" width="28" height="28" alt="Blazing Fast" />
+</a>
+&nbsp;
+<a href="https://blazingfast.io/" target="_blank" rel="noopener noreferrer">
+  <img
+    src="https://img.shields.io/badge/INFRASTRUCTURE%20SPONSOR-Blazing%20Fast-111111?style=for-the-badge&labelColor=0B0B0B&color=E7E2DA"
+    alt="Infrastructure Sponsor — Blazing Fast"
+  />
+</a>
+
+<br />
+<br />
+
 ![Next.js](https://img.shields.io/badge/Next.js-16.2-black?style=for-the-badge&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue?style=for-the-badge&logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4.2-38bdf8?style=for-the-badge&logo=tailwindcss)
@@ -172,6 +186,7 @@ npm start
 ## 📊 Google Sheets & Automation Setup
 
 Detailed instructions on how to set up the Google Spreadsheet, paste the Apps Script code, and deploy the Web App endpoint are documented in:
+
 👉 **[Google Sheets & Automation Setup Guide](docs/GOOGLE_SHEETS_SETUP.md)**
 
 ---
